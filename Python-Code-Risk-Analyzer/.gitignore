@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+python_real_vuln_dataset.jsonl
+python_ast_features.csv
+python_risk_model.pkl
+.DS_Store
+Thumbs.db
+.vscode/
